@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" role="img" aria-label="College complaint management background">
+  <defs>
+    <linearGradient id="sky" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#0f766e"/>
+      <stop offset=".58" stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+  <rect width="1440" height="900" fill="url(#sky)"/>
+  <rect x="135" y="330" width="1170" height="360" rx="18" fill="#f8fafc" opacity=".94"/>
+  <rect x="210" y="420" width="150" height="270" fill="#0f766e" opacity=".9"/>
+  <rect x="420" y="420" width="150" height="270" fill="#2563eb" opacity=".88"/>
+  <rect x="630" y="420" width="150" height="270" fill="#0f766e" opacity=".9"/>
+  <rect x="840" y="420" width="150" height="270" fill="#2563eb" opacity=".88"/>
+  <rect x="1050" y="420" width="150" height="270" fill="#0f766e" opacity=".9"/>
+  <path d="M120 330h1200L720 150z" fill="#e2e8f0"/>
+  <rect x="120" y="690" width="1200" height="50" fill="#cbd5e1"/>
+  <circle cx="1080" cy="232" r="70" fill="#facc15" opacity=".86"/>
+  <rect x="480" y="540" width="480" height="150" fill="#1f2937" opacity=".92"/>
+  <text x="720" y="625" text-anchor="middle" font-family="Arial" font-size="44" font-weight="700" fill="#fff">CMS</text>
+</svg>
